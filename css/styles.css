@@ -1,0 +1,125 @@
+/* Newspaper-style CSS for black and white portfolio */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 3px double #000000;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.date {
+    font-style: italic;
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+main {
+    column-count: 2;
+    column-gap: 40px;
+    column-rule: 1px solid #000000;
+}
+
+article {
+    break-inside: avoid;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px dotted #000000;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 5px;
+}
+
+.byline {
+    font-style: italic;
+    margin: 0 0 15px 0;
+    font-size: 14px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 20px;
+}
+
+ul li:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+}
+
+.project {
+    margin-bottom: 20px;
+}
+
+.project h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+    text-decoration: underline;
+}
+
+p {
+    margin: 0 0 15px 0;
+    text-align: justify;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    main {
+        column-count: 1;
+        column-gap: 0;
+        column-rule: none;
+    }
+    
+    header h1 {
+        font-size: 36px;
+    }
+    
+    h2 {
+        font-size: 24px;
+    }
+}
+
+/* Subtle hover effects for interactivity */
+article:hover {
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease;
+}
+
+.project:hover h3 {
+    text-decoration: none;
+    border-bottom: 1px solid #000000;
+}
